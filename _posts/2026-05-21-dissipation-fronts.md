@@ -4,7 +4,6 @@ title: "Dissipation-Selected Resonant Fronts in a Driven-Dissipative Bose-Hubbar
 date: 2026-05-21
 categories: [research]
 status: "Accepted (Communications Physics)"
-list_first: true
 arxiv_link: https://doi.org/10.48550/arXiv.2605.21900
 authors: "Wei-Guo Ma and Heng Fan"
 tags: [Driven-Dissipative Systems, Bose-Hubbard Lattice]

@@ -20,6 +20,7 @@ exclude:
   - .editorconfig
   - .git
   - .jekyll-cache
+  - AGENTS.md
   - Gemfile
   - Gemfile.lock
   - LICENSE.md

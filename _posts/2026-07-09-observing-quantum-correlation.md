@@ -1,7 +1,8 @@
 ---
 layout: research_post
 title: "Observing Quantum Correlation Dynamics in Tunable Superconducting Bose-Hubbard Simulators"
-date: 2026-07-09
+date: 2026-07-28
+permalink: /other_works/2026/07/09/observing-quantum-correlation/
 categories: [other_works]
 status: "Published (Physical Review Letters 137, 050603)"
 online_web: https://doi.org/10.1103/hj9h-3tjc
