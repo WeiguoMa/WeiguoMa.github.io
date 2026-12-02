@@ -340,7 +340,7 @@ description: Research and publications by Weiguo Ma in programmable quantum simu
                             <span class="meta-tag status-default">{{ post.status | default: "Preparation" }}</span>
                         {% endif %}
 
-                        <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+                        <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%B %Y" }}</time>
                     </div>
 
                     <h3 class="paper-title serif-font"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
@@ -385,7 +385,7 @@ description: Research and publications by Weiguo Ma in programmable quantum simu
                             <span class="meta-tag status-default">{{ post.status | default: "Project" }}</span>
                         {% endif %}
 
-                        <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+                        <time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%B %Y" }}</time>
                     </div>
 
                     <h3 class="paper-title serif-font"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
