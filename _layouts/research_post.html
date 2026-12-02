@@ -345,8 +345,6 @@ layout: null
             </div>
             {% endif %}
             <div class="meta-info">
-                <time datetime="{{ page.date | date: "%Y-%m-%d" }}">{{ page.date | date: "%B %Y" }}</time> |
-
                 {% assign status_lower = page.status | downcase %}
                 {% if status_lower contains 'published' %}
                     <span class="status-badge status-published">{{ page.status }}</span>
